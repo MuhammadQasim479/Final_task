@@ -2,7 +2,7 @@ import React from 'react'
 
 const RecoveryPath = () => {
   return (
-    <div>RecoveryPath</div>
+    <div className='w-full min-h-screen flex items-center justify-center'>RecoveryPath</div>
   )
 }
 

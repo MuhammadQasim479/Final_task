@@ -2,7 +2,7 @@ import React from 'react'
 
 const Profile = () => {
   return (
-    <div>Profile</div>
+    <div className='w-full min-h-screen flex items-center justify-center'>Profile</div>
   )
 }
 
